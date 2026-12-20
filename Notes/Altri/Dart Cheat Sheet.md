@@ -128,8 +128,78 @@ print(prova); // il programma non darà più errore perché prova può essere nu
 
 #### Overview principali dati built-in
 
+```Dart
+num n = 5; // superclasse di int e double
+int n = 5;
+double n = 5.5;
+String str = "Come on, come all to this tragic affair";
+bool b = true;
+List list = [1, 2, 3]; //lista ordinata con ripetizioni
+Set s = {1, 2, 3}; //lista non ordinata senza ripetizioni
+Map m = {"name": "Gerard", "Surname": "Way"};
+Runes r = new Runes('\u{1F995}')
+```
+
+`r` contiene un carattere Unicode:
+
+![[Pasted image 20260924184622.png]]
+
+>[!info] Operazioni numeri
+>1.
+>```Dart
+>String t = "5"
+>double n = 5.5 + double.parse(t); // converte la variabile nel tipo desiderato
+>```
+>2.
+>``` Dart
+>double n = 14.6
+>print(n.ceil()) // approssima per eccesso
+>print(n.floor()) // approssima per difetto
+>print(n.round()) // aprossima al numero intero più vicino (14.6 -> 15, 14.4 -> 14)
+>```
 
 
+>[!info] Operazioni stringhe
+>1.
+>```Dart
+>String str = "What a catch, Donnie!!";
+>print(str.length); // stampa il numero di caratteri
+>```
+>2.
+>``` Dart
+>String str = "What a catch, Donnie!!";
+>print(str[0]); // stampa il carattere in posizione 0
+>```
+>3.
+>```Dart
+>String str1 = "and without you";
+>String str2 = " is how i disappear";
+>print(str1 + str2); // concatena le due stringhe (out: "and without you is how i disappear")
+>```
+>4.
+>```Dart
+>int n = "21";
+>String str = "st century breakdown"
+>print("${n} ${str}"); // output: 21st century breakdown
+>```
+>5.
+>``` Dart
+>str.contains('char'); // ritorna true se il carattere è contenuto nella stringa
+>str.indexOf('char'); // ritorna l'indice del carattere nella stringa
+>str.lastIndexOf('char'); // ritona l'ultima istanza del carattere nella stringa
+>str.toUpperCase(); // ritorna la stringa in maiuscolo
+>str.toLowerCase(); // ritorna la stringa in minuscolo
+>str.split(" "); // divide la stringa per il carattere indicato (in questo caso lo spazio) e le mette in una lista
+>str.substring(start, end); // prende i carattere della stringa in un range
+>```
+
+>[!info] Liste
+>```Dart
+>void main(List<String> arguments){
+>	int n = 1;
+>
+>	List
+>}
+>```
 
 ---
-
